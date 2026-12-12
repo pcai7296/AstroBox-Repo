@@ -1,4 +1,4 @@
- gz��8I����}6.�iz��{�Z�����s��
+ �B+2W�	͊������p=����n{�u���
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -2135,9 +2135,6 @@ The animated effects are on Xiaohongshu (RedNote); follow me **@叫我Brin就好
 
 動きのある効果は小紅書（RedNote）でご覧いただけます。**@叫我Brin就好** をぜひフォローしてください。p�
 com.xiaochong.campus小宠校园	quick_app"myyouhh*&astrobox-resource-com-xiaochong-campus2481d604:media/logo.pngBmedia/bu.pngJ养成J宠物J	小游戏J	史莱姆J动画J像素JQ版J萌宠J萌J可爱J街机J抽卡J	回合制J战斗J种田J种植J农场J模拟经营J单机J休闲J治愈J互动J装备J装扮J养殖J小鸡J饲养J家禽RxiaomiZxmb9pZxmb10pb
-force_paidp�
-com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch2d67dae9:media/logo.pngBmedia/IMG_259758_1200x800.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
-xmrw5xringZxmb10pZxmb9pb
 force_paidp�
 979866159539MD EDGE MODULAR	watchface"	DevonStee*astrobox-resource-9798661595392a7e0b8f:media/01-图标-1比1.pngBmedia/cover-preview-cw.pngJbrinJBrinJBRINJ叫我brin就好J叫我Brin就好JFitbitJfitbitJFITBITJ圆环J心率J	卡路里J步数J天气J紫色J	大数字J简约设计JAODJ小米手环表盘J小米手环9J小米手环9ProJ小米手环10ProJREDMI Watch 5J红米手表5JREDMI Watch 6J红米手表6RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9Zxmb9pZxmb10pZxmrw6Zxmrw5j�
 enMD EDGE MODULAR�## This update
@@ -2206,8 +2203,7 @@ force_paidp�
 xmrw5xringZxmrw6Zxmb9pZxmb10pZxmb10Zxmb10nfcZxmb11Zxmb11nfcZxmb9b
 force_paidp�
 9798362716213D台球	watchface"	sharpice6*astrobox-resource-9798362716212a6d53c1:media/tq.pngBmedia/tq.webpJ台球J3DJ联机RxiaomiZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pb
-force_paidp�
-979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-9798202611772e2718a7:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
+force_paidp�
 club.geekpie.techpieTechPie	quick_app"steven42121*techpie_wear210b8329:media/techpie-p-dark-1024.webpB,media/techpie-astrobox-cover-v2-1200x800.pngJ学习JtechpieJskdJ校园J课表J	离线码J作业RxiaomiZxmb10Zxmb9Zxmb11Zxmb11nfcZxmb10nfcZxmb10pZxmb9pZxmws441Zxmws4Zxmws5p�
 com.18sxb.donareDONARE	quick_app"18shixianbei* astrobox-resource-com-dsh-donare23f19c30:media/1796551234118.pngBmedia/1796572750643.webpJgalgameJ游戏J移植RxiaomiZxmb10pZxmb9pp�
 979821740701日蚀 · ECLIPSE	watchface"infatuation326*astrobox-resource-979821740701219c2d10:media/icon_eclipse_512.webpB"media/cover_eclipse_2400x1600.webpJ日蚀J极简J动态RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pp�
@@ -2317,8 +2313,8 @@ force_paidp�
 force_paidp�
 com.haooz.cheduleNexio课程表	quick_app"Alittlejelly*NexioSchedule-for-MiBand24e66426:media/show_icon.pngBmedia/cover-1.pngJ	课程表J	悬浮tabJ简约课表RxiaomiZxmb10pZxmb10Zxmb11Zxmb10nfcZxmb11nfcZxmrw5Zxmrw6Z
 xmrw5xringZxmb9Zxmb9pZ
-xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
-neomusicNeoMusiccanopus"	OrPudding*NeoMusic-Band-AstroBox-Resource2(6e0136895e72914c9eb030028711c839977470d3:media/icon.webpBmedia/cover.webpJ音乐J	播放器JCanopusJ蓝牙J马达RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+xmws4xringZxmws441Zxmws4Zxmws541Zxmws5p�
+neomusicNeoMusiccanopus"	OrPudding*NeoMusic-Band-AstroBox-Resource22cde2e0:media/icon.webpBmedia/cover.webpJ音乐J	播放器JCanopusJ蓝牙J马达RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha2a5c2429:media/icon.pngBmedia/figma_untitled2.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsRxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Z
@@ -2332,4 +2328,8 @@ force_paidp�
 com.pkr.handheld宝可梦肉鸽	quick_app"play3yy*	bkmygv1.227955d97:media/61319.pngBmedia/63627.jpgJ	快应用J	宝可梦J宝可梦肉鸽J小米手环9ProJ离线J像素JfixedJ小米手环10proRxiaomiZxmb9pZxmb10pp�
 979812100901旅行喵伴	watchface"
 jianding24*astrobox-resource-97981210090125864426:media/icon.webpBmedia/cover.webpJ阿呜J小猫J互动J旅行J	明信片J喵伴RxiaomiZxmb9pZxmb10pZxmrw6Zxmb9Zxmb10Zxmb10nfcZxmb11Zxmb11nfcb
+force_paidp�
+979820261177soahc应用锁	watchface"SYMX514*astrobox-resource-97982026117722fdb5ac:media/1000033482.webpBmedia/1000033586.webpJ	应用锁JsoahcJsoahc应用锁J锁J应用RxiaomiZxmb10pp�
+com.taskschd.dfwatch三角洲行动	quick_app"taskschd1145*&astrobox-resource-com-taskschd-dfwatch252172ce:media/logo.pngBmedia/IMG_259758_1200x800.jpgJ	搜打撤J战术设计J据点争夺J	三角洲J枪战RxiaomiZxmrw5Zxmrw6Z
+xmrw5xringZxmb10pZxmb9pb
 force_paidp
